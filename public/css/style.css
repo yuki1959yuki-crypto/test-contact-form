@@ -1,0 +1,81 @@
+body {
+    background-color: #ffffff !important;
+    color: #8b7f73 !important;
+    font-family: 'Times New Roman', 'Georgia', 'Hiragino Mincho ProN', 'MS P明朝', serif !important;
+    margin: 0;
+    padding: 0;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+select,
+textarea {
+    background-color: #f7f6f5 !important;
+    border: 1px solid #e0dad4 !important;
+    color: #8b7f73 !important;
+    border-radius: 0px !important;
+    padding: 12px 15px;
+    box-sizing: border-box;
+    transition: all 0.2s;
+    font-family: inherit;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #ccc5be !important;
+}
+
+button[type="submit"]:not(.btn-delete),
+.btn-submit {
+    background-color: #7b6f63 !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 0px !important;
+    padding: 12px 60px;
+    font-size: 14px;
+    font-weight: normal;
+    cursor: pointer;
+    font-family: inherit;
+    letter-spacing: 1px;
+    transition: background-color 0.2s;
+}
+
+button[type="submit"]:not(.btn-delete):hover {
+    background-color: #665b51 !important;
+}
+
+.gender-label {
+    display: inline-flex;
+    align-items: center;
+    cursor: pointer;
+    margin-right: 30px;
+    color: #8b7f73;
+    font-size: 14px;
+}
+
+.gender-radio {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.radio-circle {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    border: 1px solid #8b7f73;
+    border-radius: 50%;
+    margin-right: 8px;
+    background-color: #ffffff;
+    vertical-align: middle;
+    position: relative;
+}
+
+.gender-radio:checked+.radio-circle {
+    background-color: #8b7f73 !important;
+    border-color: #8b7f73 !important;
+}
+
